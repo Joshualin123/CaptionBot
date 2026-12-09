@@ -1,0 +1,6 @@
+# Core backend dependencies (no AI models).
+fastapi>=0.115
+uvicorn>=0.30
+websockets>=12
+numpy>=1.26
+soundcard>=0.4.2

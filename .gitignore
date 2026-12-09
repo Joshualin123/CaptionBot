@@ -1,0 +1,11 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node / Electron
+node_modules/
+frontend/dist/
+
+# Local data
+*.wav

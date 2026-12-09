@@ -1,0 +1,17 @@
+# Optional AI models. Install on 64-bit Python (verified on 3.14: torch 2.15,
+# transformers 5.27 and sentencepiece 0.2.3 all have Windows wheels).
+#
+# Speech recognition (recommended):
+#   pip install faster-whisper
+#
+# NLLB-200 translation via PyTorch (large download, CPU or CUDA):
+#   pip install torch transformers sentencepiece
+#
+# NLLB-200 translation without PyTorch at runtime:
+#   1. pip install ctranslate2 transformers sentencepiece
+#   2. Convert the model once with ct2-transformers-converter
+#   3. Set CAPTIONBOT_NLLB_CT2_DIR to the converted folder
+faster-whisper>=1.0
+ctranslate2>=4.0
+transformers>=4.40
+sentencepiece>=0.2
